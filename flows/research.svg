@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 384" role="img" aria-labelledby="title desc">
+<title id="title">按模型准备输入业务流程</title>
+<desc id="desc">社交媒体文本。按模型准备输入。长文本滑窗分段：BERT + BiLSTM。提取词项特征：TF-IDF + 随机森林。对照两类模型的预测结果。在测试集上比较准确率与 F1。</desc>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#596e90"/></marker></defs>
+<g fill="none" stroke="#596e90" stroke-width="1.6"><path d="M235 47 V65" marker-end="url(#tip)"/>
+<path d="M235 106 V120 H125 V134" marker-end="url(#tip)"/>
+<path d="M125 175 V193" marker-end="url(#tip)"/>
+<path d="M125 234 V249 H235 V262" marker-end="url(#tip)"/>
+<path d="M235 106 V120 H345 V134" marker-end="url(#tip)"/>
+<path d="M345 175 V193" marker-end="url(#tip)"/>
+<path d="M345 234 V249 H235 V262" marker-end="url(#tip)"/>
+<path d="M235 303 V318 H235 V332" marker-end="url(#tip)"/>
+</g>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1d304f"><rect x="110" y="9" width="250" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="235" y="34">社交媒体文本</text>
+<rect x="110" y="68" width="250" height="38" rx="9" fill="#e7eefc" stroke="#91aada"/><text x="235" y="93">按模型准备输入</text>
+<rect x="52.5" y="137" width="145" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="125" y="162">长文本滑窗分段</text>
+<rect x="52.5" y="196" width="145" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="125" y="221">BERT + BiLSTM</text>
+<rect x="272.5" y="137" width="145" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="345" y="162">提取词项特征</text>
+<rect x="272.5" y="196" width="145" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="345" y="221">TF-IDF + 随机森林</text>
+<rect x="97.5" y="265" width="275" height="38" rx="9" fill="#e7eefc" stroke="#91aada"/><text x="235" y="290">对照两类模型的预测结果</text>
+<rect x="65" y="335" width="340" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="235" y="360">在测试集上比较准确率与 F1</text>
+</g>
+</svg>

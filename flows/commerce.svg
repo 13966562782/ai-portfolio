@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 384" role="img" aria-labelledby="title desc">
+<title id="title">识别服务意图业务流程</title>
+<desc id="desc">客户咨询。识别服务意图。商品咨询：检索商品资料。订单查询：查询订单信息。售后咨询：匹配售后政策。检查证据是否充分。充分 → 附依据回答。不足 → 转人工。</desc>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#596e90"/></marker></defs>
+<g fill="none" stroke="#596e90" stroke-width="1.6"><path d="M235 47 V65" marker-end="url(#tip)"/>
+<path d="M235 106 V120 H80 V134" marker-end="url(#tip)"/>
+<path d="M80 175 V193" marker-end="url(#tip)"/>
+<path d="M80 234 V249 H235 V262" marker-end="url(#tip)"/>
+<path d="M235 106 V120 H235 V134" marker-end="url(#tip)"/>
+<path d="M235 175 V193" marker-end="url(#tip)"/>
+<path d="M235 234 V249 H235 V262" marker-end="url(#tip)"/>
+<path d="M235 106 V120 H390 V134" marker-end="url(#tip)"/>
+<path d="M390 175 V193" marker-end="url(#tip)"/>
+<path d="M390 234 V249 H235 V262" marker-end="url(#tip)"/>
+<path d="M235 303 V318 H125 V332" marker-end="url(#tip)"/>
+<path d="M235 303 V318 H345 V332" marker-end="url(#tip)"/>
+</g>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#1d304f"><rect x="110" y="9" width="250" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="235" y="34">客户咨询</text>
+<rect x="110" y="68" width="250" height="38" rx="9" fill="#e7eefc" stroke="#91aada"/><text x="235" y="93">识别服务意图</text>
+<rect x="7.5" y="137" width="145" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="80" y="162">商品咨询</text>
+<rect x="7.5" y="196" width="145" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="80" y="221">检索商品资料</text>
+<rect x="162.5" y="137" width="145" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="235" y="162">订单查询</text>
+<rect x="162.5" y="196" width="145" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="235" y="221">查询订单信息</text>
+<rect x="317.5" y="137" width="145" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="390" y="162">售后咨询</text>
+<rect x="317.5" y="196" width="145" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="390" y="221">匹配售后政策</text>
+<rect x="97.5" y="265" width="275" height="38" rx="9" fill="#e7eefc" stroke="#91aada"/><text x="235" y="290">检查证据是否充分</text>
+<rect x="19.5" y="335" width="211" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="125" y="360">充分 → 附依据回答</text>
+<rect x="239.5" y="335" width="211" height="38" rx="9" fill="#ffffff" stroke="#bcc8d9"/><text x="345" y="360">不足 → 转人工</text>
+</g>
+</svg>
