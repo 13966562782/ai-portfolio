@@ -1,0 +1,253 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "企知云枢 · 企业知识与员工考核业务流程",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "legend": {
+      "entries": {
+        "frontend": {
+          "label": "用户参与与结果"
+        },
+        "backend": {
+          "label": "业务处理"
+        },
+        "database": {
+          "label": "业务资料与记录"
+        },
+        "security": {
+          "label": "业务判断与审核"
+        },
+        "external": {
+          "label": "资料来源"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "business0",
+      "label": "企业知识准备与补充核对"
+    },
+    {
+      "id": "business1",
+      "label": "员工日常知识服务"
+    },
+    {
+      "id": "business2",
+      "label": "员工培训与考核"
+    }
+  ],
+  "mainPath": [
+    "request",
+    "need",
+    "service",
+    "lookup",
+    "check",
+    "answer"
+  ],
+  "nodes": [
+    {
+      "id": "material",
+      "lane": "business0",
+      "col": 3,
+      "type": "database",
+      "label": "汇集企业知识资料",
+      "sublabel": "制度、业务手册与培训资料",
+      "width": 148
+    },
+    {
+      "id": "supplement",
+      "lane": "business0",
+      "col": 4,
+      "type": "backend",
+      "label": "补充查阅相关资料",
+      "sublabel": "依据不足时继续核对",
+      "width": 148
+    },
+    {
+      "id": "request",
+      "lane": "business1",
+      "col": 0,
+      "type": "frontend",
+      "label": "员工发起服务需求",
+      "sublabel": "提问、查资料或参加考核",
+      "width": 148
+    },
+    {
+      "id": "need",
+      "lane": "business1",
+      "col": 1,
+      "type": "backend",
+      "label": "明确问题与资料范围",
+      "sublabel": "结合追问或附图理解需求",
+      "width": 148
+    },
+    {
+      "id": "service",
+      "lane": "business1",
+      "col": 2,
+      "type": "security",
+      "label": "选择业务服务",
+      "sublabel": "日常咨询或培训考核",
+      "width": 148
+    },
+    {
+      "id": "lookup",
+      "lane": "business1",
+      "col": 3,
+      "type": "backend",
+      "label": "查阅制度与业务信息",
+      "sublabel": "知识问答、主题总结或数据查询",
+      "width": 148
+    },
+    {
+      "id": "check",
+      "lane": "business1",
+      "col": 4,
+      "type": "security",
+      "label": "检查答复依据",
+      "sublabel": "核对是否相关、完整和可信",
+      "width": 148
+    },
+    {
+      "id": "answer",
+      "lane": "business1",
+      "col": 5,
+      "type": "frontend",
+      "label": "提供可追溯答复",
+      "sublabel": "附来源；未覆盖时说明局限",
+      "width": 148
+    },
+    {
+      "id": "scope",
+      "lane": "business2",
+      "col": 2,
+      "type": "backend",
+      "label": "确定考核资料与范围",
+      "sublabel": "选定知识库或指定学习资料",
+      "width": 148
+    },
+    {
+      "id": "exam",
+      "lane": "business2",
+      "col": 3,
+      "type": "backend",
+      "label": "组织试题并检查",
+      "sublabel": "题目与答案合格后进入答题",
+      "width": 148
+    },
+    {
+      "id": "score",
+      "lane": "business2",
+      "col": 4,
+      "type": "backend",
+      "label": "员工答题与评分",
+      "sublabel": "检查作答并形成评分结果",
+      "width": 148
+    },
+    {
+      "id": "record",
+      "lane": "business2",
+      "col": 5,
+      "type": "database",
+      "label": "保存考核记录",
+      "sublabel": "保留答题与评分结果",
+      "width": 148
+    }
+  ],
+  "edges": [
+    {
+      "id": "business_link_0",
+      "from": "request",
+      "to": "need"
+    },
+    {
+      "id": "business_link_1",
+      "from": "need",
+      "to": "service"
+    },
+    {
+      "id": "business_link_2",
+      "from": "service",
+      "to": "lookup",
+      "label": "日常咨询"
+    },
+    {
+      "id": "business_link_3",
+      "from": "material",
+      "to": "lookup"
+    },
+    {
+      "id": "business_link_4",
+      "from": "lookup",
+      "to": "check"
+    },
+    {
+      "id": "business_link_5",
+      "from": "check",
+      "to": "supplement",
+      "label": "依据不足"
+    },
+    {
+      "id": "business_link_6",
+      "from": "supplement",
+      "to": "lookup",
+      "label": "补充核对"
+    },
+    {
+      "id": "business_link_7",
+      "from": "check",
+      "to": "answer",
+      "label": "核对后答复"
+    },
+    {
+      "id": "business_link_8",
+      "from": "service",
+      "to": "scope",
+      "label": "培训考核"
+    },
+    {
+      "id": "business_link_9",
+      "from": "scope",
+      "to": "exam"
+    },
+    {
+      "id": "business_link_10",
+      "from": "exam",
+      "to": "score"
+    },
+    {
+      "id": "business_link_11",
+      "from": "score",
+      "to": "record"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "项目背景",
+      "items": [
+        "企业制度、业务手册与培训资料分散，员工查找和理解成本高。",
+        "统一提供内部知识咨询、资料总结和业务数据查询服务。"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "知识服务规则",
+      "items": [
+        "答复需有相关资料支撑；依据不足时补充查阅并检查。",
+        "附来源便于核对，资料未覆盖时明确说明，不编造结论。"
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "培训考核价值",
+      "items": [
+        "围绕指定资料生成单选、判断和简答题，完成答题与评分。",
+        "保存考核记录，减少人工组题、阅卷及重复制度咨询工作。"
+      ]
+    }
+  ]
+}

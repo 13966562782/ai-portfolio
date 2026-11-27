@@ -1,0 +1,195 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "抑郁倾向辅助识别系统 · 业务使用流程",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "legend": {
+      "entries": {
+        "frontend": {
+          "label": "用户参与与结果"
+        },
+        "backend": {
+          "label": "业务处理"
+        },
+        "database": {
+          "label": "业务资料与记录"
+        },
+        "security": {
+          "label": "业务判断与审核"
+        },
+        "external": {
+          "label": "资料来源"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "business0",
+      "label": "使用者提交待分析资料"
+    },
+    {
+      "id": "business1",
+      "label": "按使用方式开展文本分析"
+    },
+    {
+      "id": "business2",
+      "label": "结果查看与批量整理"
+    }
+  ],
+  "mainPath": [
+    "submission",
+    "mode",
+    "single",
+    "analysis",
+    "result",
+    "interpretation",
+    "export"
+  ],
+  "nodes": [
+    {
+      "id": "submission",
+      "lane": "business0",
+      "col": 0,
+      "type": "frontend",
+      "label": "提交用户文本资料",
+      "sublabel": "昵称、性别、简介与多条推文",
+      "width": 148
+    },
+    {
+      "id": "mode",
+      "lane": "business0",
+      "col": 1,
+      "type": "security",
+      "label": "选择分析方式",
+      "sublabel": "单条分析或批量分析",
+      "width": 148
+    },
+    {
+      "id": "single",
+      "lane": "business1",
+      "col": 1,
+      "type": "backend",
+      "label": "分析单个用户",
+      "sublabel": "整理该用户的相关文本",
+      "width": 148
+    },
+    {
+      "id": "batch",
+      "lane": "business1",
+      "col": 2,
+      "type": "backend",
+      "label": "分析多个用户",
+      "sublabel": "逐个处理待分析用户资料",
+      "width": 148
+    },
+    {
+      "id": "analysis",
+      "lane": "business1",
+      "col": 3,
+      "type": "backend",
+      "label": "识别文本中的倾向",
+      "sublabel": "综合多条内容形成用户级结果",
+      "width": 148
+    },
+    {
+      "id": "result",
+      "lane": "business2",
+      "col": 3,
+      "type": "frontend",
+      "label": "查看辅助识别结果",
+      "sublabel": "显示是否存在抑郁倾向",
+      "width": 148
+    },
+    {
+      "id": "interpretation",
+      "lane": "business2",
+      "col": 4,
+      "type": "frontend",
+      "label": "查看可视化与解释",
+      "sublabel": "结合展示信息理解分析结果",
+      "width": 148
+    },
+    {
+      "id": "export",
+      "lane": "business2",
+      "col": 5,
+      "type": "database",
+      "label": "导出批量结果",
+      "sublabel": "便于汇总、整理与研究分析",
+      "width": 148
+    }
+  ],
+  "edges": [
+    {
+      "id": "business_link_0",
+      "from": "submission",
+      "to": "mode"
+    },
+    {
+      "id": "business_link_1",
+      "from": "mode",
+      "to": "single",
+      "label": "单条"
+    },
+    {
+      "id": "business_link_2",
+      "from": "mode",
+      "to": "batch",
+      "label": "批量"
+    },
+    {
+      "id": "business_link_3",
+      "from": "single",
+      "to": "analysis"
+    },
+    {
+      "id": "business_link_4",
+      "from": "batch",
+      "to": "analysis"
+    },
+    {
+      "id": "business_link_5",
+      "from": "analysis",
+      "to": "result"
+    },
+    {
+      "id": "business_link_6",
+      "from": "result",
+      "to": "interpretation"
+    },
+    {
+      "id": "business_link_7",
+      "from": "interpretation",
+      "to": "export"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "项目背景",
+      "items": [
+        "本科毕业设计，面向社交媒体文本中的抑郁倾向辅助识别。",
+        "结合个人简介及多条推文，按用户而非单条推文形成分析结果。"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "使用场景",
+      "items": [
+        "支持单个用户分析，也支持批量分析与结果导出。",
+        "较长文本分段分析后综合判断，减少直接截断造成的信息遗漏。"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "结果使用边界",
+      "items": [
+        "展示文本中的倾向分类与辅助解释，供研究和结果整理使用。",
+        "文本分析结果不等同于临床诊断，不延伸为治疗或医疗干预流程。"
+      ]
+    }
+  ]
+}

@@ -5,6 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="王宇畅的大模型应用开发作品集，涵盖 AI Agent、Agentic RAG 与知识服务。" />
     <title>王宇畅 · AI 开发作品集</title>
+    <script>
+      // Apply before rendering to avoid flashing the opposite theme on refresh.
+      (() => {
+        let saved;
+        try { saved = localStorage.getItem('portfolio-theme'); } catch {}
+        document.documentElement.dataset.theme = saved === 'light' || saved === 'dark'
+          ? saved : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

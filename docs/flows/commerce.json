@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "合肥 i 百大 · 电商客服业务流程",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "legend": {
+      "entries": {
+        "frontend": {
+          "label": "用户参与与结果"
+        },
+        "backend": {
+          "label": "业务处理"
+        },
+        "database": {
+          "label": "业务资料与记录"
+        },
+        "security": {
+          "label": "业务判断与审核"
+        },
+        "external": {
+          "label": "资料来源"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "business0",
+      "label": "顾客咨询与需求确认"
+    },
+    {
+      "id": "business1",
+      "label": "按业务类型处理诉求"
+    },
+    {
+      "id": "business2",
+      "label": "答复交付与服务改进"
+    }
+  ],
+  "mainPath": [
+    "request",
+    "need",
+    "category",
+    "product",
+    "check",
+    "answer",
+    "feedback"
+  ],
+  "nodes": [
+    {
+      "id": "request",
+      "lane": "business0",
+      "col": 0,
+      "type": "frontend",
+      "label": "顾客发起咨询",
+      "sublabel": "商品、订单、物流或售后问题",
+      "width": 148
+    },
+    {
+      "id": "need",
+      "lane": "business0",
+      "col": 1,
+      "type": "backend",
+      "label": "确认顾客诉求",
+      "sublabel": "结合前文核对订单与已知情况",
+      "width": 148
+    },
+    {
+      "id": "category",
+      "lane": "business0",
+      "col": 2,
+      "type": "security",
+      "label": "判断服务类型",
+      "sublabel": "选择相应的业务处理路径",
+      "width": 148
+    },
+    {
+      "id": "product",
+      "lane": "business1",
+      "col": 2,
+      "type": "backend",
+      "label": "解答商品问题",
+      "sublabel": "查商品资料与常见问答",
+      "width": 148
+    },
+    {
+      "id": "order",
+      "lane": "business1",
+      "col": 3,
+      "type": "backend",
+      "label": "查询订单与物流",
+      "sublabel": "核对订单归属和当前状态",
+      "width": 148
+    },
+    {
+      "id": "aftersales",
+      "lane": "business1",
+      "col": 4,
+      "type": "backend",
+      "label": "处理退款退货咨询",
+      "sublabel": "核对订单与售后政策",
+      "width": 148
+    },
+    {
+      "id": "complaint",
+      "lane": "business1",
+      "col": 5,
+      "type": "backend",
+      "label": "受理投诉或人工诉求",
+      "sublabel": "提供人工服务与工单入口",
+      "width": 148
+    },
+    {
+      "id": "check",
+      "lane": "business2",
+      "col": 2,
+      "type": "security",
+      "label": "判断依据是否充分",
+      "sublabel": "核对业务事实与政策要求",
+      "width": 148
+    },
+    {
+      "id": "human",
+      "lane": "business2",
+      "col": 3,
+      "type": "security",
+      "label": "转交人工客服",
+      "sublabel": "资料不足或需要人工处理",
+      "width": 148
+    },
+    {
+      "id": "answer",
+      "lane": "business2",
+      "col": 4,
+      "type": "frontend",
+      "label": "交付答复与可选操作",
+      "sublabel": "说明来源，必要时请顾客确认",
+      "width": 148
+    },
+    {
+      "id": "feedback",
+      "lane": "business2",
+      "col": 5,
+      "type": "database",
+      "label": "复盘问题并完善知识",
+      "sublabel": "收集未解决问题与顾客反馈",
+      "width": 148
+    }
+  ],
+  "edges": [
+    {
+      "id": "business_link_0",
+      "from": "request",
+      "to": "need"
+    },
+    {
+      "id": "business_link_1",
+      "from": "need",
+      "to": "category"
+    },
+    {
+      "id": "business_link_2",
+      "from": "category",
+      "to": "product",
+      "label": "商品咨询"
+    },
+    {
+      "id": "business_link_3",
+      "from": "category",
+      "to": "order",
+      "label": "订单或物流"
+    },
+    {
+      "id": "business_link_4",
+      "from": "category",
+      "to": "aftersales",
+      "label": "退款退货"
+    },
+    {
+      "id": "business_link_5",
+      "from": "category",
+      "to": "complaint",
+      "label": "投诉或人工"
+    },
+    {
+      "id": "business_link_6",
+      "from": "product",
+      "to": "check"
+    },
+    {
+      "id": "business_link_7",
+      "from": "order",
+      "to": "check"
+    },
+    {
+      "id": "business_link_8",
+      "from": "aftersales",
+      "to": "check"
+    },
+    {
+      "id": "business_link_9",
+      "from": "complaint",
+      "to": "human"
+    },
+    {
+      "id": "business_link_10",
+      "from": "check",
+      "to": "human",
+      "label": "依据不足"
+    },
+    {
+      "id": "business_link_11",
+      "from": "check",
+      "to": "answer",
+      "label": "依据充分"
+    },
+    {
+      "id": "business_link_12",
+      "from": "human",
+      "to": "answer",
+      "label": "人工处理"
+    },
+    {
+      "id": "business_link_13",
+      "from": "answer",
+      "to": "feedback"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "项目背景",
+      "items": [
+        "服务合肥百货大楼电商的商品咨询、订单查询与售后服务。",
+        "缓解高频重复咨询，让顾客更快获得业务答复与服务入口。"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "业务规则",
+      "items": [
+        "退款退货先核对订单与政策，避免无依据的售后承诺。",
+        "建工单或退款等操作先确认；订单不明确时请顾客补充或选择。"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "服务闭环",
+      "items": [
+        "无法可靠答复时转人工，并记录未解决的问题。",
+        "相似问题归并后经人工审核完善知识，供后续客服服务使用。"
+      ]
+    }
+  ]
+}

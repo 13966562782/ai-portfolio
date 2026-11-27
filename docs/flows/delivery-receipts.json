@@ -1,0 +1,137 @@
+[
+  {
+    "schemaVersion": 1,
+    "ok": true,
+    "command": "deliver",
+    "type": "workflow",
+    "input": "C:\\Users\\0\\Desktop\\个人网站\\ai-portfolio\\docs\\flows\\hospital.json",
+    "output": "C:\\Users\\0\\Desktop\\个人网站\\ai-portfolio\\public\\flows\\hospital.html",
+    "specification": {
+      "sha256": "56975cdc4b913af9c2617c2a46903bbe9fd795c0c9370e0cec0cbe03f8a370c8",
+      "bytes": 5544
+    },
+    "artifact": {
+      "sha256": "391e6e739e02a37e79efe7a968f3ee013f6965823f9ae14f0a381e28c4da00d2",
+      "bytes": 812158
+    },
+    "validation": {
+      "checksPassed": 9,
+      "checkCount": 9,
+      "compositionProfile": "showcase",
+      "compositionStatus": "pass",
+      "errors": 0,
+      "warnings": 0
+    },
+    "browser_evidence": "passed",
+    "visual_review": "passed",
+    "correction_rounds": 1
+  },
+  {
+    "schemaVersion": 1,
+    "ok": true,
+    "command": "deliver",
+    "type": "workflow",
+    "input": "C:\\Users\\0\\Desktop\\个人网站\\ai-portfolio\\docs\\flows\\herbs.json",
+    "output": "C:\\Users\\0\\Desktop\\个人网站\\ai-portfolio\\public\\flows\\herbs.html",
+    "specification": {
+      "sha256": "3dac71bf5f182f52c53f955293090a912c204a7d3a99fc3656c5dca4fedd65e7",
+      "bytes": 4995
+    },
+    "artifact": {
+      "sha256": "f2bad726220c8ba9e229fba629551c81fa8300b49c0fa7a45d7b0fdc58402526",
+      "bytes": 809266
+    },
+    "validation": {
+      "checksPassed": 9,
+      "checkCount": 9,
+      "compositionProfile": "showcase",
+      "compositionStatus": "pass",
+      "errors": 0,
+      "warnings": 0
+    },
+    "browser_evidence": "passed",
+    "visual_review": "passed",
+    "correction_rounds": 0
+  },
+  {
+    "schemaVersion": 1,
+    "ok": true,
+    "command": "deliver",
+    "type": "workflow",
+    "input": "C:\\Users\\0\\Desktop\\个人网站\\ai-portfolio\\docs\\flows\\commerce.json",
+    "output": "C:\\Users\\0\\Desktop\\个人网站\\ai-portfolio\\public\\flows\\commerce.html",
+    "specification": {
+      "sha256": "a49296a6a5cfbbd5c734cfe5900b613fc6dbd03bfb04784039064d35bea731a6",
+      "bytes": 5747
+    },
+    "artifact": {
+      "sha256": "c7ee99a7037b87db50c26f17aae61d984c6db5837b72ce9b5f21f7dea402351d",
+      "bytes": 813057
+    },
+    "validation": {
+      "checksPassed": 9,
+      "checkCount": 9,
+      "compositionProfile": "showcase",
+      "compositionStatus": "pass",
+      "errors": 0,
+      "warnings": 0
+    },
+    "browser_evidence": "passed",
+    "visual_review": "passed",
+    "correction_rounds": 0
+  },
+  {
+    "schemaVersion": 1,
+    "ok": true,
+    "command": "deliver",
+    "type": "workflow",
+    "input": "C:\\Users\\0\\Desktop\\个人网站\\ai-portfolio\\docs\\flows\\enterprise.json",
+    "output": "C:\\Users\\0\\Desktop\\个人网站\\ai-portfolio\\public\\flows\\enterprise.html",
+    "specification": {
+      "sha256": "363aeaae1207864ace3ada567c12b5513d79ef960c22b482bf3f23a573c49a47",
+      "bytes": 5707
+    },
+    "artifact": {
+      "sha256": "4899a7c9a9c183876e662665d7426fa2c98dec497ec0abd843ee8370476e28d5",
+      "bytes": 813026
+    },
+    "validation": {
+      "checksPassed": 9,
+      "checkCount": 9,
+      "compositionProfile": "showcase",
+      "compositionStatus": "pass",
+      "errors": 0,
+      "warnings": 0
+    },
+    "browser_evidence": "passed",
+    "visual_review": "passed",
+    "correction_rounds": 0
+  },
+  {
+    "schemaVersion": 1,
+    "ok": true,
+    "command": "deliver",
+    "type": "workflow",
+    "input": "C:\\Users\\0\\Desktop\\个人网站\\ai-portfolio\\docs\\flows\\research.json",
+    "output": "C:\\Users\\0\\Desktop\\个人网站\\ai-portfolio\\public\\flows\\research.html",
+    "specification": {
+      "sha256": "f3a1a0b633c6ac21ad1fbdea12a01b233d7bff89c7460f8526833023de09197e",
+      "bytes": 4431
+    },
+    "artifact": {
+      "sha256": "eac529381e6ca958401c7feb3a5b69355c33bbb3aa41892f7a5cb0073509a98b",
+      "bytes": 805654
+    },
+    "validation": {
+      "checksPassed": 9,
+      "checkCount": 9,
+      "compositionProfile": "showcase",
+      "compositionStatus": "pass",
+      "errors": 0,
+      "warnings": 0
+    },
+    "browser_evidence": "passed",
+    "visual_review": "passed",
+    "correction_rounds": 0
+  }
+]

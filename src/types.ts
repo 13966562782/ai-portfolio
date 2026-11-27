@@ -3,7 +3,10 @@ export interface Project {
   category: string;
   title: string;
   date: string;
+  organization: string;
+  role: string;
   summary: string;
+  overview: string;
   tags: string[];
   metric: string;
   work: string[];

@@ -1,0 +1,251 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "医院健康咨询平台 · 业务流程",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "legend": {
+      "entries": {
+        "frontend": {
+          "label": "用户参与与结果"
+        },
+        "backend": {
+          "label": "业务处理"
+        },
+        "database": {
+          "label": "业务资料与记录"
+        },
+        "security": {
+          "label": "业务判断与审核"
+        },
+        "external": {
+          "label": "资料来源"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "business0",
+      "label": "患者咨询与需求判断"
+    },
+    {
+      "id": "business1",
+      "label": "按需提供健康服务"
+    },
+    {
+      "id": "business2",
+      "label": "服务审核与结果交付"
+    }
+  ],
+  "mainPath": [
+    "request",
+    "context",
+    "need",
+    "triage",
+    "check",
+    "result",
+    "record"
+  ],
+  "nodes": [
+    {
+      "id": "request",
+      "lane": "business0",
+      "col": 0,
+      "type": "frontend",
+      "label": "患者提出健康问题",
+      "sublabel": "描述症状或提交药品资料",
+      "width": 148
+    },
+    {
+      "id": "context",
+      "lane": "business0",
+      "col": 1,
+      "type": "backend",
+      "label": "了解患者情况",
+      "sublabel": "补充症状、病史与既往信息",
+      "width": 148
+    },
+    {
+      "id": "need",
+      "lane": "business0",
+      "col": 2,
+      "type": "security",
+      "label": "判断风险与服务需求",
+      "sublabel": "优先识别紧急症状",
+      "width": 148
+    },
+    {
+      "id": "urgent",
+      "lane": "business0",
+      "col": 3,
+      "type": "security",
+      "label": "紧急就医提示",
+      "sublabel": "发现急症时优先提示就医",
+      "width": 148
+    },
+    {
+      "id": "triage",
+      "lane": "business1",
+      "col": 2,
+      "type": "backend",
+      "label": "分诊咨询",
+      "sublabel": "症状补问与科室推荐",
+      "width": 148
+    },
+    {
+      "id": "medicine",
+      "lane": "business1",
+      "col": 3,
+      "type": "backend",
+      "label": "用药信息咨询",
+      "sublabel": "了解药品与用药注意事项",
+      "width": 148
+    },
+    {
+      "id": "education",
+      "lane": "business1",
+      "col": 4,
+      "type": "backend",
+      "label": "健康科普与就医指引",
+      "sublabel": "健康知识、就医流程与服务",
+      "width": 148
+    },
+    {
+      "id": "check",
+      "lane": "business2",
+      "col": 2,
+      "type": "security",
+      "label": "检查服务答复",
+      "sublabel": "核对依据、风险与服务边界",
+      "width": 148
+    },
+    {
+      "id": "human",
+      "lane": "business2",
+      "col": 3,
+      "type": "security",
+      "label": "转交人工复核",
+      "sublabel": "高风险或依据不足时介入",
+      "width": 148
+    },
+    {
+      "id": "result",
+      "lane": "business2",
+      "col": 4,
+      "type": "frontend",
+      "label": "患者获得服务结果",
+      "sublabel": "就医建议、用药信息或科普",
+      "width": 148
+    },
+    {
+      "id": "record",
+      "lane": "business2",
+      "col": 5,
+      "type": "database",
+      "label": "保留咨询记录",
+      "sublabel": "记录答复依据与处理过程",
+      "width": 148
+    }
+  ],
+  "edges": [
+    {
+      "id": "business_link_0",
+      "from": "request",
+      "to": "context"
+    },
+    {
+      "id": "business_link_1",
+      "from": "context",
+      "to": "need"
+    },
+    {
+      "id": "business_link_2",
+      "from": "need",
+      "to": "urgent",
+      "label": "紧急症状"
+    },
+    {
+      "id": "business_link_3",
+      "from": "need",
+      "to": "triage",
+      "label": "分诊需求"
+    },
+    {
+      "id": "business_link_4",
+      "from": "need",
+      "to": "medicine",
+      "label": "用药需求"
+    },
+    {
+      "id": "business_link_5",
+      "from": "need",
+      "to": "education",
+      "label": "科普或指引"
+    },
+    {
+      "id": "business_link_6",
+      "from": "triage",
+      "to": "check"
+    },
+    {
+      "id": "business_link_7",
+      "from": "medicine",
+      "to": "check"
+    },
+    {
+      "id": "business_link_8",
+      "from": "education",
+      "to": "check"
+    },
+    {
+      "id": "business_link_9",
+      "from": "check",
+      "to": "human",
+      "label": "需人工介入"
+    },
+    {
+      "id": "business_link_10",
+      "from": "check",
+      "to": "result",
+      "label": "审核通过"
+    },
+    {
+      "id": "business_link_11",
+      "from": "human",
+      "to": "result"
+    },
+    {
+      "id": "business_link_12",
+      "from": "result",
+      "to": "record"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "项目背景",
+      "items": [
+        "服务医院互联网医疗与患者健康咨询场景。",
+        "将分诊、用药咨询、健康科普及就医指引集中到一个服务入口。"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "业务规则",
+      "items": [
+        "急症优先提示就医；用药答复关注过敏、禁忌及相互作用。",
+        "高风险或依据不足时转人工，不以咨询结果替代诊断或处方。"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "业务价值",
+      "items": [
+        "帮助患者了解就医方向与健康信息，减少重复咨询。",
+        "保留处理依据与历史记录，便于服务追溯和后续咨询。"
+      ]
+    }
+  ]
+}

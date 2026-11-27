@@ -1,26 +1,47 @@
 [
-  [
-    "Agent 工作流",
-    "LangGraph、LangChain、StateGraph、工具调用、条件路由、人工介入、重试与降级。"
-  ],
-  [
-    "RAG 与知识图谱",
-    "BM25 与向量混合召回、RRF、Reranker、Query Rewriting、HyDE、CRAG、Neo4j。"
-  ],
-  [
-    "后端与服务化",
-    "Python、FastAPI、Pydantic、HTTPX、Asyncio、SSE、Docker、Git。"
-  ],
-  [
-    "模型接入与结构化输出",
-    "LLM、VLM、Embedding、Prompt Engineering、Function Calling 和上下文管理。"
-  ],
-  [
-    "评测与安全",
-    "RAGAS、Recall、MRR、Faithfulness、证据门禁、低置信拒答与数据隔离。"
-  ],
-  [
-    "数据与原型开发",
-    "MySQL、PostgreSQL、Redis、Elasticsearch、Milvus、ChromaDB、Dify、Coze。"
-  ]
+  {
+    "title": "编程与后端",
+    "tags": ["Python", "FastAPI", "Asyncio", "SSE"],
+    "detail": "使用 Python 与 FastAPI 开发大模型应用接口，结合 Pydantic 完成数据校验，通过 HTTPX、Asyncio 实现异步调用与并行检索。支持 SSE 流式响应，具备接口联调、异常处理和自动化测试经验。"
+  },
+  {
+    "title": "AI Agent",
+    "tags": ["LangChain", "LangGraph", "Tool Calling"],
+    "detail": "基于 LangChain、LangGraph 编排可控的 Agent 工作流，覆盖意图路由、任务规划、工具调用和结果反思。结合 StateGraph 管理会话与任务状态，支持人工介入、异常重试和降级处理，具备医疗、电商及企业知识服务场景的实践经验。"
+  },
+  {
+    "title": "RAG 与知识库",
+    "tags": ["混合检索", "Reranker", "CRAG / Self-RAG", "Neo4j / Cypher"],
+    "detail": "具备从文档解析、智能分块、向量入库到引用溯源的完整开发经验。使用 Elasticsearch、Milvus、ChromaDB 构建检索链路，结合 BM25、向量召回、RRF 与 Reranker 优化检索质量；通过查询改写、HyDE、CRAG 和 Self-RAG 改善复杂问题的回答效果。使用 Neo4j 构建中医药实体与关系图谱，结合 BGE、FAISS 完成实体匹配，通过 Cypher 查询生成与 EXPLAIN 校验支持药材、方剂知识查询及多轮追问。"
+  },
+  {
+    "title": "大模型应用",
+    "tags": ["Prompt Engineering", "Structured Output", "LLM / VLM"],
+    "detail": "围绕业务任务设计提示词、结构化输出和 Function Calling，接入 LLM、VLM 与 Embedding 模型。结合滑动窗口、异步摘要与工具结果裁剪管理多轮上下文，整合文本、图像及检索证据；具备模型 API 调用与本地应用经验，了解 vLLM、Ollama。"
+  },
+  {
+    "title": "安全与评测",
+    "tags": ["权限控制", "证据门禁", "离线评测"],
+    "detail": "通过用户数据隔离、工具权限校验和证据置信度门禁控制回答风险，支持低置信拒答、高风险转人工与安全审核。使用 RAGAS 及自定义规则开展离线评测，结合 Recall、MRR、Faithfulness 和答案覆盖度，持续优化检索参数与判断阈值。"
+  },
+  {
+    "title": "数据存储",
+    "tags": ["MySQL", "PostgreSQL", "Redis"],
+    "detail": "使用 MySQL、PostgreSQL 管理业务数据、文档元数据与处理状态，结合 Redis 实现高频问答缓存和分布式锁。能够协同使用关系数据、向量索引与缓存，支持用户数据隔离及检索条件过滤。"
+  },
+  {
+    "title": "工程化与部署",
+    "tags": ["Linux", "Git", "Docker / Compose"],
+    "detail": "使用 Linux、Git、Docker 与 Docker Compose 完成开发协作和容器化部署，推动大模型应用从核心链路开发到服务化交付。具备接口联调、运行日志排查和异常定位经验，了解 Kubernetes 与 CI/CD。"
+  },
+  {
+    "title": "低代码 AI 平台",
+    "tags": ["Dify", "Coze", "工作流编排"],
+    "detail": "使用 Dify、Coze 搭建知识库问答与 Agent 应用，结合工作流编排和插件能力对接业务需求。能够快速完成原型搭建与功能验证，支持 AI 应用在具体业务场景中落地。"
+  },
+  {
+    "title": "AI 辅助研发",
+    "tags": ["Codex", "Claude Code", "Cursor"],
+    "detail": "熟练使用 Codex、Claude Code、Cursor 辅助编码、代码重构与测试，提高日常研发效率。实际使用过 DeepSeek Harness、WorkBuddy、Qoder、Xiaomi MiMo 等 Agent 工具，能够结合任务选择合适的辅助研发方式。"
+  }
 ]

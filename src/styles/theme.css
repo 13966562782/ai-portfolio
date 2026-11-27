@@ -6,5 +6,52 @@
   --muted: #515f6d;
   --line: #d4d8d6;
   --accent: #234ebe;
+  --accent-hover: #183d9e;
+  --on-accent: #fff;
+  --tag-bg: #eef1f4;
+  --tag-text: #394d69;
+  --contact-bg: #e9eef8;
+  --skill-hover: #eef1f7;
+  --skill-open: #eef2f8;
+  --fact-text: #244a86;
   font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #1b1b1f;
+  --surface: #232327;
+  --text: #e2e2e8;
+  --muted: #afb0bc;
+  --line: #3b3b43;
+  --accent: #a5bdff;
+  --accent-hover: #c2d1ff;
+  --on-accent: #19233d;
+  --tag-bg: #2d303b;
+  --tag-text: #c4cee2;
+  --contact-bg: #242833;
+  --skill-hover: #252831;
+  --skill-open: #252a36;
+  --fact-text: #adc6f5;
+}
+
+/* Reveal the actual new page from the theme button in both directions. */
+html.theme-revealing::view-transition-group(root) { animation-duration: 550ms; }
+html.theme-revealing::view-transition-old(root),
+html.theme-revealing::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html.theme-revealing::view-transition-old(root) { z-index: 1; }
+html.theme-revealing::view-transition-new(root) {
+  z-index: 2;
+  animation: theme-reveal 550ms cubic-bezier(.4, 0, .2, 1) both;
+}
+@keyframes theme-reveal {
+  from { clip-path: circle(0px at var(--theme-reveal-x) var(--theme-reveal-y)); }
+  to { clip-path: circle(var(--theme-reveal-radius) at var(--theme-reveal-x) var(--theme-reveal-y)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.theme-revealing::view-transition-group(root),
+  html.theme-revealing::view-transition-new(root) { animation: none; }
 }

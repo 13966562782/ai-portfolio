@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "草本通 · 中医药知识服务业务流程",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "legend": {
+      "entries": {
+        "frontend": {
+          "label": "用户参与与结果"
+        },
+        "backend": {
+          "label": "业务处理"
+        },
+        "database": {
+          "label": "业务资料与记录"
+        },
+        "security": {
+          "label": "业务判断与审核"
+        },
+        "external": {
+          "label": "资料来源"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "business0",
+      "label": "中药材知识准备"
+    },
+    {
+      "id": "business1",
+      "label": "用户查询与知识答复"
+    },
+    {
+      "id": "business2",
+      "label": "补充服务与连续咨询"
+    }
+  ],
+  "mainPath": [
+    "question",
+    "need",
+    "subject",
+    "lookup",
+    "answer",
+    "followup"
+  ],
+  "nodes": [
+    {
+      "id": "material",
+      "lane": "business0",
+      "col": 0,
+      "type": "external",
+      "label": "汇集中药与方剂资料",
+      "sublabel": "整理分散的药材知识",
+      "width": 148
+    },
+    {
+      "id": "relations",
+      "lane": "business0",
+      "col": 1,
+      "type": "backend",
+      "label": "梳理药材知识关系",
+      "sublabel": "药材、功效、来源与方剂组成",
+      "width": 148
+    },
+    {
+      "id": "reference",
+      "lane": "business0",
+      "col": 2,
+      "type": "database",
+      "label": "形成统一知识资料",
+      "sublabel": "供咨询时核对相关事实",
+      "width": 148
+    },
+    {
+      "id": "question",
+      "lane": "business1",
+      "col": 0,
+      "type": "frontend",
+      "label": "用户提出问题",
+      "sublabel": "例如：某药材有什么功效",
+      "width": 148
+    },
+    {
+      "id": "need",
+      "lane": "business1",
+      "col": 1,
+      "type": "backend",
+      "label": "理解本次咨询",
+      "sublabel": "结合前文明确追问对象",
+      "width": 148
+    },
+    {
+      "id": "subject",
+      "lane": "business1",
+      "col": 2,
+      "type": "security",
+      "label": "确认药材或方剂",
+      "sublabel": "将口语名称对应到标准名称",
+      "width": 148
+    },
+    {
+      "id": "lookup",
+      "lane": "business1",
+      "col": 3,
+      "type": "backend",
+      "label": "查阅相关知识",
+      "sublabel": "查来源、功效或组成关系",
+      "width": 148
+    },
+    {
+      "id": "answer",
+      "lane": "business1",
+      "col": 4,
+      "type": "frontend",
+      "label": "提供知识答复",
+      "sublabel": "围绕用户问题组织说明",
+      "width": 148
+    },
+    {
+      "id": "followup",
+      "lane": "business1",
+      "col": 5,
+      "type": "frontend",
+      "label": "用户继续追问",
+      "sublabel": "沿用已明确的药材或方剂",
+      "width": 148
+    },
+    {
+      "id": "general",
+      "lane": "business2",
+      "col": 1,
+      "type": "backend",
+      "label": "回应通用问题",
+      "sublabel": "非中医药知识需求另行答复",
+      "width": 148
+    }
+  ],
+  "edges": [
+    {
+      "id": "business_link_0",
+      "from": "material",
+      "to": "relations"
+    },
+    {
+      "id": "business_link_1",
+      "from": "relations",
+      "to": "reference"
+    },
+    {
+      "id": "business_link_2",
+      "from": "reference",
+      "to": "lookup"
+    },
+    {
+      "id": "business_link_3",
+      "from": "question",
+      "to": "need"
+    },
+    {
+      "id": "business_link_4",
+      "from": "need",
+      "to": "subject",
+      "label": "中医药问题"
+    },
+    {
+      "id": "business_link_5",
+      "from": "subject",
+      "to": "lookup"
+    },
+    {
+      "id": "business_link_6",
+      "from": "lookup",
+      "to": "answer"
+    },
+    {
+      "id": "business_link_7",
+      "from": "answer",
+      "to": "followup"
+    },
+    {
+      "id": "business_link_8",
+      "from": "followup",
+      "to": "need",
+      "label": "补充提问"
+    },
+    {
+      "id": "business_link_9",
+      "from": "need",
+      "to": "general",
+      "label": "通用问题"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "项目背景",
+      "items": [
+        "面向药通网的中药材知识服务，解决资料分散和查找困难。",
+        "用户可以直接提问，无需先熟悉专业名称或资料结构。"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "服务范围",
+      "items": [
+        "支持药材来源、药材功效与方剂组成三类知识查询。",
+        "把日常说法对应到标准名称，减少因称呼差异造成的查询偏差。"
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "连续咨询体验",
+      "items": [
+        "追问时延续上一轮的药材或方剂，减少反复说明。",
+        "按简历中的知识服务主业务呈现，不纳入内容发布扩展。"
+      ]
+    }
+  ]
+}

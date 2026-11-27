@@ -9,7 +9,6 @@
 | `src/data/profile.ts` | 姓名、介绍、邮箱、导航、工作与教育经历 |
 | `src/data/projects.json` | 五个项目的标题、说明、标签、职责和评测结果；`flow` 是稳定的项目标识 |
 | `src/data/skills.json` | 技能列表 |
-| `src/data/demoCases.json` | 首页预设工作流演示内容 |
 | `src/styles/theme.css` | 全站颜色、字体等主题变量 |
 | `src/styles/site.css` | 页面布局与组件样式 |
 | `public/flows/` | 项目流程图，文件名对应项目 `flow` |

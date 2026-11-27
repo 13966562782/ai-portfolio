@@ -1,0 +1,52 @@
+.contact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: 48px;
+  position: relative;
+  padding: 44px 40px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: 6px;
+  background: var(--surface);
+}
+.contact .kicker { display: flex; align-items: center; gap: 20px; margin-bottom: 22px; font-size: .72rem; }
+.contact .kicker > span { font-size: 1.3rem; font-weight: 400; line-height: 1; }
+.contact h2 { margin: 0 0 16px; font-size: clamp(1.65rem, 2.5vw, 2rem); letter-spacing: .02em; line-height: 1.6; }
+.contact h2 > span { display: block; font-family: "STSong", "SimSun", serif; font-weight: 400; }
+.contact .contact-description { max-width: 29em; margin: 0; color: var(--muted); font-size: .85rem; line-height: 1.95; }
+.contact-signature { display: block; margin-top: 24px; color: var(--muted); font-size: .7rem; }
+.contact-signature > span { margin-inline: 9px; color: var(--line); }
+.contact-methods { position: relative; min-width: 0; }
+.contact-method { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 26px 0; }
+.contact-method + .contact-method { border-top: 1px solid var(--line); }
+.contact-icon { display: grid; place-items: center; width: 40px; height: 40px; background: var(--contact-bg); color: var(--accent); border-radius: 50%; }
+.contact-icon svg { width: 22px; height: 22px; }
+.contact-method-info { min-width: 0; }
+.contact-label { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 5px; color: var(--muted); font-size: .75rem; }
+.contact-label > span { font: .6rem/1.5 ui-monospace, monospace; letter-spacing: .1em; }
+.contact-value { display: block; width: fit-content; max-width: 100%; color: var(--text); font-family: ui-monospace, Consolas, monospace; font-size: clamp(.85rem, 1.3vw, 1rem); font-weight: 500; overflow-wrap: anywhere; user-select: all; }
+.contact-email { user-select: auto; }
+.contact-email > span { display: inline-block; margin-left: 8px; color: var(--accent); }
+.contact-email:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+.contact-copy { min-height: 40px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 4px; color: var(--text); background: transparent; font-size: .72rem; white-space: nowrap; transition: background .18s, border-color .18s, color .18s; }
+.contact-copy:hover { border-color: var(--accent); background: var(--contact-bg); color: var(--accent); }
+.contact #copy-status { position: absolute; top: 100%; left: 0; right: 0; padding-top: 6px; font-size: .72rem; overflow-wrap: anywhere; }
+@media (max-width: 1000px) {
+  .contact { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 32px; }
+  .contact h2 > span { display: inline; }
+  .contact .contact-description { max-width: 42em; }
+  .contact-signature { margin-top: 16px; }
+}
+@media (max-width: 435px) {
+  .contact { padding: 26px 20px 38px; gap: 12px; }
+  .contact .kicker { margin-bottom: 16px; }
+  .contact h2 { font-size: 1.45rem; }
+  .contact h2 > span { display: block; }
+  .contact-method { grid-template-columns: 30px minmax(0, 1fr) auto; gap: 10px; padding: 20px 0; }
+  .contact-icon { width: 30px; height: 30px; }
+  .contact-icon svg { width: 18px; height: 18px; }
+  .contact-copy { padding-inline: 8px; font-size: .65rem; }
+  .contact-value { font-size: .78rem; }
+}
+@media (prefers-reduced-motion: reduce) { .contact-copy { transition: none; } }
