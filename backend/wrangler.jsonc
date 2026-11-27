@@ -1,0 +1,10 @@
+{
+  "name": "wangyuchang-portfolio-api",
+  "main": "worker.py",
+  "compatibility_date": "2026-11-27",
+  "compatibility_flags": ["python_workers"],
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "api.wangyuchang.icu", "custom_domain": true }
+  ]
+}

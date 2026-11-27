@@ -1,19 +1,14 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="王宇畅的大模型应用开发作品集，涵盖 AI Agent、Agentic RAG 与知识服务。"><title>王宇畅 · AI 开发作品集</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
-<body><a class="skip" href="#main">跳到主要内容</a><header><nav class="wrap"><a class="brand" href="#main"><span> W </span> 王宇畅</a><div><a href="#projects">项目</a><a href="#experience">经历</a><a href="#skills">技能</a><a href="#contact">联系</a></div></nav></header>
-<main id="main" class="wrap"><section class="hero"><div><p class="kicker"><i></i> AI AGENT &amp; AGENTIC RAG</p><h1>王宇畅</h1><h2>大模型应用开发工程师</h2><p class="intro">拥有 3 年大模型应用开发经验，专注于 Agent 工作流、混合检索与回答质量评测，参与过医疗、电商和企业知识服务项目。</p><div class="actions"><a class="primary" href="#projects">浏览项目</a><a class="secondary" href="#experience">查看履历 ↗</a></div></div>
-<div class="pipeline"><div class="pipeline-head"><span>工作流演示</span><span class="tiny">点击节点体验示例</span></div>
-<div class="route-art" role="group" aria-label="工作流节点">
-<button type="button" data-node="query">Query</button><button type="button" data-node="router">Router</button>
-<div><button type="button" data-node="knowledge">检索证据</button><button type="button" data-node="order">业务工具</button></div></div>
-<p id="demo-query"></p><div aria-live="polite"><p id="step-title"></p><p id="step-desc"></p></div>
-<div id="steps" role="group" aria-label="演示步骤"></div><button id="demo-next" class="secondary" type="button">下一步 →</button></div></section>
-<section id="projects"><div class="section-head"><div><p class="kicker">SELECTED WORK</p><h2>项目作品</h2></div><div id="filters" aria-label="项目分类"></div></div><div id="projects-grid" class="grid"></div></section>
-<section id="experience"><p class="kicker">EXPERIENCE</p><h2>工作与教育</h2><div class="timeline">
-<article><time>2025.04 — 2026.09</time><div><h3>安徽亚创电子科技有限公司</h3><p class="role">大模型应用工程师</p><p>参与医院 AI 健康咨询和药通网知识服务研发，开发医疗多 Agent 工作流、报告检索、安全审核及中医药图谱问答。</p></div></article>
-<article><time>2023.09 — 2025.04</time><div><h3>鲸品云数字科技（安徽）有限公司</h3><p class="role">大模型应用开发工程师</p><p>参与电商智能客服和企业 Agentic RAG 建设，开发混合检索、意图路由、检索纠正与离线评测流程。</p></div></article>
-<article><time>2020.09 — 2024.06</time><div><h3>合肥师范学院</h3><p class="role">数据科学与大数据技术 · 本科</p><p>获大数据与人工智能应用大赛大数据软件组一等奖、全国大学生电子商务“三创赛”安徽省二等奖。</p></div></article></div></section>
-<section id="skills"><p class="kicker">TOOLKIT</p><h2>核心技能</h2><div id="skill-list" class="skill-grid"></div></section>
-<section id="contact" class="contact"><div><p class="kicker">CONTACT</p><h2>联系我</h2><p>欢迎通过邮箱联系我，交流大模型应用开发岗位、AI Agent 工作流或 RAG 项目。</p></div><div class="contact-actions"><a id="email" class="primary" href="mailto:13966562782@163.com">13966562782@163.com</a><button class="secondary" id="copy">复制邮箱</button><span id="copy-status" role="status"></span></div></section></main>
-<footer class="wrap">王宇畅 · AI 开发作品集</footer>
-<dialog id="detail" aria-labelledby="detail-title"><div class="dialog-top"><p class="kicker" id="detail-category"></p><form method="dialog"><button class="secondary" aria-label="关闭项目详情">关闭</button></form></div><h2 id="detail-title"></h2><div id="detail-body"></div></dialog></body></html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="王宇畅的大模型应用开发作品集，涵盖 AI Agent、Agentic RAG 与知识服务。" />
+    <title>王宇畅 · AI 开发作品集</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>请启用 JavaScript 查看项目作品及交互演示。联系邮箱：13966562782@163.com</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

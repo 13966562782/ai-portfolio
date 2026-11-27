@@ -1,0 +1,26 @@
+[
+  [
+    "Agent 工作流",
+    "LangGraph、LangChain、StateGraph、工具调用、条件路由、人工介入、重试与降级。"
+  ],
+  [
+    "RAG 与知识图谱",
+    "BM25 与向量混合召回、RRF、Reranker、Query Rewriting、HyDE、CRAG、Neo4j。"
+  ],
+  [
+    "后端与服务化",
+    "Python、FastAPI、Pydantic、HTTPX、Asyncio、SSE、Docker、Git。"
+  ],
+  [
+    "模型接入与结构化输出",
+    "LLM、VLM、Embedding、Prompt Engineering、Function Calling 和上下文管理。"
+  ],
+  [
+    "评测与安全",
+    "RAGAS、Recall、MRR、Faithfulness、证据门禁、低置信拒答与数据隔离。"
+  ],
+  [
+    "数据与原型开发",
+    "MySQL、PostgreSQL、Redis、Elasticsearch、Milvus、ChromaDB、Dify、Coze。"
+  ]
+]

@@ -1,0 +1,10 @@
+:root {
+  color-scheme: light;
+  --bg: #f8f7f2;
+  --surface: #fffefa;
+  --text: #182637;
+  --muted: #515f6d;
+  --line: #d4d8d6;
+  --accent: #234ebe;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+}
